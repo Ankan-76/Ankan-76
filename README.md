@@ -15,7 +15,7 @@ MCA Student @MAKAUT | WBJECA GMR 43 | Full-Stack Developer (Django, PHP, Java) |
 ---
 [![](https://komarev.com/ghpvc/?username=Ankan-76&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **Ankan-76/Ankan-76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
